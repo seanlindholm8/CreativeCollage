@@ -9,6 +9,10 @@
     box-sizing: border-box;
 }
 
+html {
+    background-color: #F9A03F;
+}
+
 body {
     margin: 0;
     min-height: 100vh;
@@ -16,12 +20,13 @@ body {
     position: relative;
     isolation: isolate;
     background: linear-gradient(to bottom, #F9A03F 0%, #F1D302 25%, #F1D302 75%, #F9A03F 100%);
+    background-attachment: fixed;
     font-family: Arial, Helvetica, sans-serif;
 }
 
 body::before {
     content: "";
-    position: absolute;
+    position: fixed;
     inset: 0;
     z-index: -1;
     background: url("cardboard-texture.jpg") center top / cover no-repeat;
@@ -31,17 +36,12 @@ body::before {
     pointer-events: none;
 }
 
-@media (min-width: 901px) {
-    body::before {
-        position: fixed;
-    }
-}
-
 h1,
 h2 {
     font-family: 'Comix Loud', Arial, Helvetica, sans-serif;
     font-weight: 900;
     text-transform: uppercase;
+    line-height: 1.1;
 }
 
 h1 {
@@ -131,10 +131,7 @@ header {
     font-weight: 900;
     letter-spacing: 0.04em;
     text-transform: uppercase;
-}
-
-.title-block h1 {
-    line-height: 0.9;
+    line-height: 1.1;
 }
 
 .category-nav {
@@ -555,10 +552,6 @@ footer {
     header {
         margin-top: 25px;
         margin-bottom: 30px;
-    }
-
-    .title-block h1 {
-        line-height: 1.8;
     }
 
     .category-card {
