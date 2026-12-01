@@ -43,7 +43,7 @@ h2 {
     font-family: 'Comix Loud', Arial, Helvetica, sans-serif;
     font-weight: 900;
     text-transform: uppercase;
-    line-height: 1.4;
+    line-height: 1.6;
 }
 
 h1 {
@@ -127,13 +127,17 @@ header {
 }
 
 .title-name {
-    margin: 0 0 clamp(12px, 2vw, 24px);
+    margin: 0 0 clamp(20px, 3vw, 36px);
     font-family: Arial, Helvetica, sans-serif;
     font-size: clamp(1rem, 2vw, 1.5rem);
     font-weight: 900;
     letter-spacing: 0.04em;
     text-transform: uppercase;
-    line-height: 1.4;
+    line-height: 1.6;
+}
+
+.title-block h1 {
+    line-height: 1.8;
 }
 
 .category-nav {
