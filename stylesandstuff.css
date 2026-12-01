@@ -10,7 +10,9 @@
 }
 
 html {
-    background-color: #F9A03F;
+    background: linear-gradient(to bottom, #F9A03F 0%, #F1D302 25%, #F1D302 75%, #F9A03F 100%);
+    background-attachment: fixed;
+    overscroll-behavior-y: none;
 }
 
 body {
@@ -41,7 +43,7 @@ h2 {
     font-family: 'Comix Loud', Arial, Helvetica, sans-serif;
     font-weight: 900;
     text-transform: uppercase;
-    line-height: 1.1;
+    line-height: 1.4;
 }
 
 h1 {
@@ -125,13 +127,13 @@ header {
 }
 
 .title-name {
-    margin: 0 0 clamp(6px, 1vw, 12px);
+    margin: 0 0 clamp(12px, 2vw, 24px);
     font-family: Arial, Helvetica, sans-serif;
     font-size: clamp(1rem, 2vw, 1.5rem);
     font-weight: 900;
     letter-spacing: 0.04em;
     text-transform: uppercase;
-    line-height: 1.1;
+    line-height: 1.4;
 }
 
 .category-nav {
