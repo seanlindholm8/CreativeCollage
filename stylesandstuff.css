@@ -43,7 +43,7 @@ h2 {
     font-family: 'Comix Loud', Arial, Helvetica, sans-serif;
     font-weight: 900;
     text-transform: uppercase;
-    line-height: 1.6;
+    line-height: 1.8;
 }
 
 h1 {
@@ -127,13 +127,13 @@ header {
 }
 
 .title-name {
-    margin: 0 0 clamp(20px, 3vw, 36px);
+    margin: 0 0 clamp(28px, 4vw, 48px);
     font-family: Arial, Helvetica, sans-serif;
     font-size: clamp(1rem, 2vw, 1.5rem);
     font-weight: 900;
     letter-spacing: 0.04em;
     text-transform: uppercase;
-    line-height: 1.6;
+    line-height: 1.8;
 }
 
 .title-block h1 {
@@ -284,7 +284,7 @@ footer {
 .footer-grid {
     width: min(1200px, calc(100% - 48px));
     display: grid;
-    grid-template-columns: 1fr 1fr 1.5fr;
+    grid-template-columns: 1fr 1fr;
     gap: clamp(16px, 4vw, 48px);
     padding-top: 24px;
     border-top: 2px solid black;
