@@ -44,8 +44,15 @@
             "It reminded me of the feeling of being watched so I threw on the twist of the current surveillance issue with flock cameras!",
             "Nothing better than art that means something."
         ].join(" "),
-        "Iron Man: Mark 1": "Artist statement for Iron Man: Mark 1.",
-        "Fun in the Sun": "Artist statement for Fun in the Sun.",
+        "Iron Man: Mark 1": [
+            "This illustration is a recreation of one of my favorite scenes from the Iron Man film.",
+            "I wanted to blend the old with the new by taking an iconic pose and throwing the modern design on top."
+        ].join(" "),
+        "Fun in the Sun": [
+            "I created this illustration based on my own photography at the local zoo.",
+            "The elephants in the original image were all inside a depressing concrete building,",
+            "and I wanted to recreate them in a more desirable environment."
+        ].join(" "),
         "Jungle Zoro Redraw": [
             "This is a remake of another illustration I made 2 years ago.",
             "I wanted to see it in my current art style to look for any progress."
@@ -55,7 +62,13 @@
             "I wanted to capture that warm and peaceful feeling I have whenever I see these adorable creatures.",
             "I had a blast playing around with the wave/ripple patterns."
         ].join(" "),
-        "Rockstar": "Artist statement for Rockstar."
+        "Rockstar": [
+            "I was given an opportunity to create an illustration to submit to a magazine.",
+            "I have no idea if it actually went anywhere, but I had fun making it nonetheless.",
+            "The subject had to be some kind of musical instrument.",
+            "As a guitar player, the Gibson SG was the first image that popped into my brain.",
+            "My favorite elements of this piece were the highlights on the pickups."
+        ].join(" ")
     };
     let currentArtworkIndex = 0;
     let zoomLevel = 1;
